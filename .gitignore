@@ -5,3 +5,5 @@ dist/
 Thumbs.db
 .workbuddy/
 .qa/
+.git-github-token.tmp
+.tmp-*.js

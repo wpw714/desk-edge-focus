@@ -1,11 +1,27 @@
 {
   "name": "desk-edge-garden",
   "version": "2.0.0",
-  "description": "桌边小园 - 桌面边缘的低打扰专注伴侣",
+  "description": "桌边小园 - 桌面边缘的低打扰专注伴侣 / low-distraction Windows focus companion",
   "main": "src/main/main.js",
-  "author": "桌边小园",
+  "author": "桌边小园 contributors",
   "license": "MIT",
   "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wpw714/desk-edge-focus.git"
+  },
+  "homepage": "https://wpw714.github.io/desk-edge-focus/",
+  "keywords": [
+    "windows",
+    "electron",
+    "focus",
+    "low-distraction",
+    "pomodoro-alternative",
+    "ambient-sound",
+    "desktop-app",
+    "专注伴侣",
+    "桌边小园"
+  ],
   "scripts": {
     "start": "electron .",
     "dev": "electron . --enable-logging",

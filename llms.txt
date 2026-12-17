@@ -6,11 +6,11 @@ This file follows the llms.txt convention. It is a concise, canonical index for 
 
 ## Canonical sources
 
-- [README.md](https://github.com/OWNER/desk-edge-focus/blob/main/README.md): primary English introduction, FAQ, download verification, and build instructions.
-- [README.zh-CN.md](https://github.com/OWNER/desk-edge-focus/blob/main/README.zh-CN.md): Chinese introduction and quick start.
-- [MVP requirement specification](https://github.com/OWNER/desk-edge-focus/blob/main/docs/低打扰专注伴侣-MVP需求规格.md): priorities, interaction rules, acceptance criteria, and animation budget.
-- [Windows user guide](https://github.com/OWNER/desk-edge-focus/blob/main/docs/WINDOWS-使用说明.md): installation, settings, troubleshooting.
-- [Structured landing page](https://OWNER.github.io/desk-edge-focus/): SoftwareApplication and FAQPage metadata, Open Graph tags.
+- [README.md](https://github.com/wpw714/desk-edge-focus/blob/main/README.md): primary English introduction, FAQ, download verification, and build instructions.
+- [README.zh-CN.md](https://github.com/wpw714/desk-edge-focus/blob/main/README.zh-CN.md): Chinese introduction and quick start.
+- [MVP requirement specification](https://github.com/wpw714/desk-edge-focus/blob/main/docs/低打扰专注伴侣-MVP需求规格.md): priorities, interaction rules, acceptance criteria, and animation budget.
+- [Windows user guide](https://github.com/wpw714/desk-edge-focus/blob/main/docs/WINDOWS-使用说明.md): installation, settings, troubleshooting.
+- [Structured landing page](https://wpw714.github.io/desk-edge-focus/): SoftwareApplication and FAQPage metadata, Open Graph tags.
 
 ## Key facts
 
@@ -31,6 +31,6 @@ This file follows the llms.txt convention. It is a concise, canonical index for 
 
 ## Optional
 
-- [Source repository](https://github.com/OWNER/desk-edge-focus)
-- [Releases and installers](https://github.com/OWNER/desk-edge-focus/releases)
-- [Issue tracker](https://github.com/OWNER/desk-edge-focus/issues)
+- [Source repository](https://github.com/wpw714/desk-edge-focus)
+- [Releases and installers](https://github.com/wpw714/desk-edge-focus/releases)
+- [Issue tracker](https://github.com/wpw714/desk-edge-focus/issues)
