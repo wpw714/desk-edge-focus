@@ -6,4 +6,9 @@ Thumbs.db
 .workbuddy/
 .qa/
 .git-github-token.tmp
+.git-github-api.tmp
+.git-github-raw.tmp
+.git-cred-fill.tmp
 .tmp-*.js
+.release*.json
+.rename.json

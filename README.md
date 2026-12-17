@@ -4,13 +4,13 @@
 
 **桌边小园**是一款开源、低打扰的 Windows 桌面专注伴侣。它默认收起为屏幕边缘的小叶子，靠近展开、离开收起；专注前只显示一件事，结束后生成专注凭证，晚上静默生成一句话复盘。花园只是即时正反馈皮肤，不做养成叙事。[阅读中文指南](README.zh-CN.md) · [完整需求规格](docs/低打扰专注伴侣-MVP需求规格.md)
 
-[Download for Windows x64](https://github.com/wpw714/desk-edge-focus/releases/download/v2.0.0/%E6%A1%8C%E8%BE%B9%E5%B0%8F%E5%9B%AD-%E4%B8%93%E6%B3%A8%E4%BC%B4%E4%BE%A3-Setup-2.0.0-x64.exe) · [Download 32-bit](https://github.com/wpw714/desk-edge-focus/releases/download/v2.0.0/%E6%A1%8C%E8%BE%B9%E5%B0%8F%E5%9B%AD-%E4%B8%93%E6%B3%A8%E4%BC%B4%E4%BE%A3-Setup-2.0.0-ia32.exe) · [Project documentation](docs/WINDOWS-使用说明.md) · [Report an issue](../../issues)
+[Download for Windows x64](https://github.com/wpw714/desk-edge-focus/releases/download/v2.0.0/desk-edge-focus-Setup-2.0.0-x64.exe) · [Download 32-bit](https://github.com/wpw714/desk-edge-focus/releases/download/v2.0.0/desk-edge-focus-Setup-2.0.0-ia32.exe) · [Project documentation](docs/WINDOWS-使用说明.md) · [Report an issue](../../issues)
 
 ---
 
 ## How do I start a focus session on Windows?
 
-1. Download the [v2.0.0 installer](https://github.com/wpw714/desk-edge-focus/releases/download/v2.0.0/%E6%A1%8C%E8%BE%B9%E5%B0%8F%E5%9B%AD-%E4%B8%93%E6%B3%A8%E4%BC%B4%E4%BE%A3-Setup-2.0.0-x64.exe). It installs for the current Windows user without administrator rights. Quit an older version first if you are upgrading.
+1. Download the [v2.0.0 installer](https://github.com/wpw714/desk-edge-focus/releases/download/v2.0.0/desk-edge-focus-Setup-2.0.0-x64.exe). It installs for the current Windows user without administrator rights. Quit an older version first if you are upgrading.
 2. Move the mouse near the leaf at the screen edge. The panel opens in about 120 ms and closes about 400 ms after you leave it.
 3. Type a **concrete next action**, not a topic: “open the draft and fix the three points in section 2”, not “write report”. Vague input is flagged once, with a “start anyway” escape hatch.
 4. Pick 5 or 15 minutes for a micro session, or 25, 50, or a custom duration. Optionally enable two or three sound sources and set each volume.
@@ -99,14 +99,14 @@ The installer is unsigned. Choose “More info → Run anyway” to continue. Fo
 
 | File | Use |
 | --- | --- |
-| `桌边小园-专注伴侣-Setup-2.0.0-x64.exe` | 64-bit Windows 10/11, most devices |
-| `桌边小园-专注伴侣-Setup-2.0.0-ia32.exe` | 32-bit Windows or compatibility scenarios |
-| `桌边小园-专注伴侣-Setup-2.0.0.exe` | Universal installer containing both architectures |
+| `desk-edge-focus-Setup-2.0.0-x64.exe` | 64-bit Windows 10/11, most devices |
+| `desk-edge-focus-Setup-2.0.0-ia32.exe` | 32-bit Windows or compatibility scenarios |
+| `desk-edge-focus-Setup-2.0.0-universal.exe` | Universal installer containing both architectures |
 
 Verify a download in the folder where you saved it:
 
 ```powershell
-Get-FileHash .\桌边小园-专注伴侣-Setup-2.0.0-x64.exe -Algorithm SHA256
+Get-FileHash .\desk-edge-focus-Setup-2.0.0-x64.exe -Algorithm SHA256
 ```
 
 | File | SHA-256 |

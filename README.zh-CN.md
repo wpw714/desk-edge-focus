@@ -2,13 +2,13 @@
 
 **桌边小园（Desk Edge Focus）是一款开源、免费的 Windows 10 / 11 桌面专注伴侣。** 它默认收起为屏幕边缘的小叶子，鼠标靠近展开、离开收起；专注前只要求填写一个具体下一步动作，结束后生成专注凭证，每晚静默生成一句话复盘。花园只是即时正反馈皮肤，不是养成游戏。
 
-[English README](README.md) · [完整需求规格](docs/低打扰专注伴侣-MVP需求规格.md) · [Windows 使用说明](docs/WINDOWS-使用说明.md) · [下载 x64](https://github.com/wpw714/desk-edge-focus/releases/download/v2.0.0/%E6%A1%8C%E8%BE%B9%E5%B0%8F%E5%9B%AD-%E4%B8%93%E6%B3%A8%E4%BC%B4%E4%BE%A3-Setup-2.0.0-x64.exe) · [下载 32 位](https://github.com/wpw714/desk-edge-focus/releases/download/v2.0.0/%E6%A1%8C%E8%BE%B9%E5%B0%8F%E5%9B%AD-%E4%B8%93%E6%B3%A8%E4%BC%B4%E4%BE%A3-Setup-2.0.0-ia32.exe)
+[English README](README.md) · [完整需求规格](docs/低打扰专注伴侣-MVP需求规格.md) · [Windows 使用说明](docs/WINDOWS-使用说明.md) · [下载 x64](https://github.com/wpw714/desk-edge-focus/releases/download/v2.0.0/desk-edge-focus-Setup-2.0.0-x64.exe) · [下载 32 位](https://github.com/wpw714/desk-edge-focus/releases/download/v2.0.0/desk-edge-focus-Setup-2.0.0-ia32.exe)
 
 ---
 
 ## 如何开始一次专注？
 
-1. 下载 [v2.0.0 安装包](https://github.com/wpw714/desk-edge-focus/releases/download/v2.0.0/%E6%A1%8C%E8%BE%B9%E5%B0%8F%E5%9B%AD-%E4%B8%93%E6%B3%A8%E4%BC%B4%E4%BE%A3-Setup-2.0.0-x64.exe)，按提示安装到当前用户，无需管理员权限。
+1. 下载 [v2.0.0 安装包](https://github.com/wpw714/desk-edge-focus/releases/download/v2.0.0/desk-edge-focus-Setup-2.0.0-x64.exe)，按提示安装到当前用户，无需管理员权限。
 2. 鼠标靠近屏幕边缘的小叶子，面板在约 120 毫秒内展开；离开约 400 毫秒后收起。
 3. 输入**具体下一步动作**：写“打开论文文档，补完第 2 节三点”，不要写“写论文”。模糊输入会被提示一次，并提供“就这样开始”按钮。
 4. 选择 5 / 15 / 25 / 50 或自定义分钟；可选 2–3 个氛围声并分别调节音量。

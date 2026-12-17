@@ -16,6 +16,14 @@
 桌边小园-专注伴侣-Setup-2.0.0.exe          # 双架构通用版，不区分位数
 ```
 
+从 GitHub Release 下载时，同一安装包使用 ASCII 文件名，便于跨平台识别：
+
+```text
+desk-edge-focus-Setup-2.0.0-x64.exe         # 64 位
+desk-edge-focus-Setup-2.0.0-ia32.exe        # 32 位
+desk-edge-focus-Setup-2.0.0-universal.exe   # 双架构通用版
+```
+
 不确定系统位数时可直接用通用版，或右键“此电脑 → 属性 → 系统类型”查看。
 
 ### 2. 安装步骤
