@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Desk Edge Focus · 桌边小园 | Low-distraction Windows focus companion</title>
+  <meta name="description" content="Desk Edge Focus is a free, open-source Windows 10/11 focus companion. One concrete next action, 5/15/25/50-minute sessions, local focus receipts, silent nightly review, and a procedural garden. No streaks, no notifications." />
+  <meta name="keywords" content="Windows focus app, low distraction productivity, desktop focus companion, Pomodoro alternative, habit tracker without streaks, white noise mixer, Electron desktop app, 桌边小园" />
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large" />
+  <link rel="canonical" href="https://OWNER.github.io/desk-edge-focus/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Desk Edge Focus · 桌边小园" />
+  <meta property="og:description" content="A small leaf at the screen edge for one concrete next action, quiet focus sessions, and a focus receipt. Open source for Windows 10 and 11." />
+  <meta property="og:url" content="https://OWNER.github.io/desk-edge-focus/" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="zh_CN" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Desk Edge Focus · 桌边小园" />
+  <meta name="twitter:description" content="Low-distraction Windows focus companion with local data, focus receipts, and a procedural garden." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Desk Edge Focus",
+    "alternateName": "桌边小园",
+    "operatingSystem": "Windows 10 1809+, Windows 11",
+    "applicationCategory": "ProductivityApplication",
+    "softwareVersion": "2.0.0",
+    "description": "A free, open-source, low-distraction focus companion for Windows. It asks for one concrete next action, runs 5/15/25/50-minute sessions, returns a focus receipt, generates a silent nightly review, and shows a procedural garden as instant feedback.",
+    "url": "https://github.com/OWNER/desk-edge-focus",
+    "downloadUrl": "https://github.com/OWNER/desk-edge-focus/releases",
+    "author": { "@type": "Organization", "name": "桌边小园 contributors" },
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "featureList": [
+      "44px edge leaf with hover expand and retract",
+      "One concrete next action per focus session",
+      "5, 15, 25, 50 and custom focus durations",
+      "Focus receipt with what, duration and next step",
+      "Silent 21:30 nightly review",
+      "Per-monitor and per-DPI position memory",
+      "Fullscreen meeting and game auto-hide",
+      "Rain, cafe, forest and keyboard sound mixing",
+      "Procedural SVG garden with no streak penalty"
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is Desk Edge Focus a Pomodoro timer or a habit tracker?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Neither in the strict sense. It uses focus durations around one concrete next action. There are no streaks to defend, no missed-day penalty, and no gamified progression."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does Desk Edge Focus work offline and where is data stored?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. It works fully offline. Tasks, receipts, reviews, garden state, sound settings, and window position are stored locally in %APPDATA%\\desk-edge-garden\\focus-state.json. No data is uploaded."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Will it interrupt a meeting or a fullscreen game?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. It hides within about 300 ms when a fullscreen app is detected. The timer continues, no completion sound is played, and receipts wait until you return."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I mix ambient sounds?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Rain, cafe, forest, and keyboard are generated locally with Web Audio. Mix up to three sources, adjust each volume, and the last mix is remembered across restarts."
+        }
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+    body { max-width: 860px; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.65; color: #1b2b25; }
+    h1 { font-size: 2rem; margin-bottom: .25rem; }
+    h2 { margin-top: 2.25rem; font-size: 1.3rem; }
+    a { color: #17664a; }
+    .lead { font-size: 1.1rem; color: #355047; }
+    code { background: #eef4f1; padding: .1rem .35rem; border-radius: 4px; }
+    footer { margin-top: 3rem; font-size: .9rem; color: #60756d; }
+  </style>
+</head>
+<body>
+  <h1>Desk Edge Focus · 桌边小园</h1>
+  <p class="lead">A free, open-source, low-distraction focus companion for Windows 10 and 11. A small leaf rests at the edge of your screen. Hover to write one concrete next action, start a quiet focus session, and receive a short focus receipt when you finish.</p>
+  <p><a href="https://github.com/OWNER/desk-edge-focus">View source on GitHub</a> · <a href="https://github.com/OWNER/desk-edge-focus/releases">Download installers</a> · <a href="https://github.com/OWNER/desk-edge-focus/blob/main/README.zh-CN.md">中文说明</a></p>
+
+  <h2>What it does</h2>
+  <p>The collapsed window is a 44px leaf pinned to any screen edge. It expands on hover and retracts when you leave. Only one task is shown, and the input asks for a concrete next action. Sessions run for 5, 15, 25, 50, or a custom number of minutes. The garden waters on start, grows one leaf every five focused minutes, and blooms at the end. A missed day only makes it look dry; the next watering restores it. Ambient sound includes rain, cafe, forest, and keyboard, generated locally with Web Audio.</p>
+
+  <h2>Privacy by default</h2>
+  <p>All data stays in <code>%APPDATA%\desk-edge-garden\focus-state.json</code>. The app does not upload data, read window titles, capture input, or access the clipboard. Auto-hide checks only the foreground process name and window rectangle. There are no system notifications and no forced Do Not Disturb mode.</p>
+
+  <h2>Frequently asked questions</h2>
+  <h3>Is this a Pomodoro timer or a habit tracker?</h3>
+  <p>Neither in the strict sense. It uses focus durations around one concrete next action, with no streaks and no missed-day penalty.</p>
+  <h3>Will it interrupt a meeting or a fullscreen game?</h3>
+  <p>No. It hides within about 300 ms when a fullscreen app is detected. Timing continues and the receipt waits quietly.</p>
+  <h3>Does it work offline?</h3>
+  <p>Yes. All features work offline, and data is stored locally in <code>%APPDATA%\desk-edge-garden\focus-state.json</code>.</p>
+
+  <footer>Desk Edge Focus 2.0.0 · MIT License · Built with Electron and Web Audio.</footer>
+</body>
+</html>

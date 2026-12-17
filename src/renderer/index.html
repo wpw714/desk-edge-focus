@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; media-src 'self' data: blob:"
+    />
+    <title>桌边小园 · 专注伴侣</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="leaf-view" id="leafView" role="button" tabindex="0" aria-label="展开桌边小园">
+      <div class="leaf-ring" id="leafRing"></div>
+      <svg class="leaf-art" viewBox="0 0 44 44" aria-hidden="true">
+        <path d="M22 36V17" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+        <path d="M21 24c-4.5-.3-7.8-3.4-8.4-7.7 4.8-.4 8.6 2.2 9 7Z" fill="currentColor" />
+        <path d="M23 21c.5-4.2 4.1-6.7 8.3-6.1-.4 4.2-3.6 6.7-8 6.5Z" fill="currentColor" opacity=".82" />
+        <g id="leafExtra"></g>
+      </svg>
+      <span class="leaf-badge" id="leafBadge" hidden></span>
+    </div>
+
+    <div class="panel-view" id="panelView" hidden>
+      <header class="panel-head drag-handle" id="dragHandle">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">✦</span>
+          <div>
+            <strong>桌边小园</strong>
+            <small id="statusLine">专注伴侣 · 点到为止</small>
+          </div>
+        </div>
+        <button class="icon-btn no-drag" id="hideBtn" type="button" title="收起" aria-label="收起">—</button>
+      </header>
+
+      <div class="screen-stack">
+        <section class="screen" id="composeScreen">
+          <div class="field-label">现在，只做这一件事</div>
+          <input id="taskInput" class="task-input" type="text" maxlength="80" placeholder="下一步：打开文档，补完第 2 节三点" autocomplete="off" />
+          <p class="hint" id="taskHint">写下具体动作，而不是一个模糊目标。</p>
+          <button class="text-btn" id="forceStartBtn" type="button" hidden>就这样开始</button>
+
+          <div class="duration-row" id="durationRow" role="radiogroup" aria-label="专注时长">
+            <button class="chip active" type="button" data-minutes="5">5 分钟</button>
+            <button class="chip" type="button" data-minutes="15">15 分钟</button>
+            <button class="chip" type="button" data-minutes="25">25 分钟</button>
+            <button class="chip" type="button" data-minutes="50">50 分钟</button>
+            <button class="chip" type="button" data-minutes="custom">自定义</button>
+          </div>
+          <div class="custom-row" id="customRow" hidden>
+            <input id="customMinutes" type="number" min="1" max="180" value="35" aria-label="自定义分钟数" />
+            <span>分钟</span>
+          </div>
+
+          <button class="primary-btn" id="startBtn" type="button">开始专注</button>
+          <div class="quick-links">
+            <button class="text-btn" id="soundLink" type="button">氛围声</button>
+            <button class="text-btn" id="settingsLink" type="button">设置</button>
+            <button class="text-btn" id="reviewLink" type="button">今日复盘</button>
+            <button class="text-btn" id="voucherLink" type="button">最近凭证</button>
+          </div>
+        </section>
+
+        <section class="screen" id="focusScreen" hidden>
+          <div class="focus-task" id="focusTask">正在专注</div>
+          <div class="timer-ring" id="timerRing">
+            <div class="timer-inner">
+              <strong id="timerDisplay">25:00</strong>
+              <small id="timerSub">安静地走完这一小步</small>
+            </div>
+          </div>
+          <div class="garden-strip">
+            <svg id="gardenStrip" viewBox="0 0 300 72" preserveAspectRatio="xMidYMid meet" aria-label="即时花园反馈">
+              <defs>
+                <linearGradient id="stripSky" x1="0" y1="0" x2="0" y2="1">
+                  <stop id="stripSkyA" offset="0%" stop-color="#dff0e2" />
+                  <stop id="stripSkyB" offset="100%" stop-color="#f5f8ec" />
+                </linearGradient>
+              </defs>
+              <rect width="300" height="72" rx="12" fill="url(#stripSky)" />
+              <g id="stripDecor"></g>
+              <path d="M0 54 Q80 48 150 54 T300 52 L300 72 L0 72Z" fill="#b98c65" opacity=".9" />
+              <g id="stripPlants"></g>
+              <g id="stripDry" hidden>
+                <path d="M40 64l10-5-4 8M250 63l-10-5 5 9" stroke="#f6e3c8" stroke-width="1.6" fill="none" opacity=".8" />
+              </g>
+            </svg>
+            <div class="water-fx" id="waterFx" hidden><i></i><i></i></div>
+          </div>
+          <div class="focus-meta">
+            <span id="pauseMeta">分心 0 次 · 不扣分</span>
+            <span id="leafMeta">长叶 0 片</span>
+          </div>
+          <div class="focus-actions">
+            <button class="primary-btn" id="pauseBtn" type="button">暂停</button>
+            <button class="ghost-btn" id="stopBtn" type="button">结束</button>
+          </div>
+        </section>
+
+        <section class="screen" id="voucherScreen" hidden>
+          <div class="voucher-head">
+            <span class="eyebrow">专注凭证</span>
+            <span id="voucherTime"></span>
+          </div>
+          <h2 id="voucherWhat"></h2>
+          <div class="voucher-stats">
+            <div><strong id="voucherDuration">0</strong><span>分钟</span></div>
+            <div><strong id="voucherPause">0</strong><span>次暂停</span></div>
+            <div><strong id="voucherLeaves">0</strong><span>片新叶</span></div>
+          </div>
+          <label class="field-label" for="nextStepInput">下一步（可留空）</label>
+          <input id="nextStepInput" class="task-input" type="text" maxlength="80" placeholder="接着要做什么？以后再定也没关系" />
+          <p class="hint" id="voucherGarden"></p>
+          <div class="voucher-actions">
+            <button class="primary-btn small" id="copyVoucherBtn" type="button">复制文案</button>
+            <button class="ghost-btn" id="saveVoucherBtn" type="button">保存图片</button>
+            <button class="ghost-btn" id="dismissVoucherBtn" type="button">收起</button>
+          </div>
+        </section>
+
+        <section class="screen" id="reviewScreen" hidden>
+          <div class="voucher-head">
+            <span class="eyebrow">每日轻复盘</span>
+            <span id="reviewDate"></span>
+          </div>
+          <p class="review-sentence" id="reviewSentence"></p>
+          <div class="voucher-stats">
+            <div><strong id="reviewMinutes">0</strong><span>分钟</span></div>
+            <div><strong id="reviewSessions">0</strong><span>次专注</span></div>
+            <div><strong id="reviewBlooms">0</strong><span>朵花</span></div>
+          </div>
+          <div class="review-list" id="reviewList"></div>
+          <div class="voucher-actions">
+            <button class="ghost-btn" id="copyReviewBtn" type="button">复制文案</button>
+            <button class="ghost-btn" id="closeReviewBtn" type="button">收起</button>
+          </div>
+        </section>
+
+        <section class="screen" id="soundScreen" hidden>
+          <div class="field-label">氛围声 · 最多三源</div>
+          <div class="sound-rows" id="soundRows"></div>
+          <label class="field-label" for="presetSelect">场景记忆</label>
+          <div class="preset-row">
+            <select id="presetSelect"></select>
+            <button class="ghost-btn" id="savePresetBtn" type="button">保存为预设</button>
+          </div>
+          <p class="hint">声音会在开始时淡入，结束时淡出。</p>
+        </section>
+
+        <section class="screen" id="settingsScreen" hidden>
+          <label class="setting-line"><span>仅专注时显示</span><select id="visibilitySelect"><option value="always">始终显示小叶子</option><option value="focus-only">仅专注时显示</option></select></label>
+          <label class="setting-line"><span>鼠标靠近浮现</span><input type="checkbox" id="hoverToggle" /></label>
+          <label class="setting-line"><span>总在最前</span><input type="checkbox" id="topToggle" /></label>
+          <label class="setting-line"><span>全屏/会议自动隐藏</span><input type="checkbox" id="autoHideToggle" /></label>
+          <label class="setting-line"><span>投屏模式（强制隐藏）</span><input type="checkbox" id="presentationToggle" /></label>
+          <label class="setting-line"><span>快捷键</span><input id="hotkeyInput" class="small-input" type="text" value="Control+Alt+Space" /></label>
+          <button class="text-btn" id="applyHotkeyBtn" type="button">应用快捷键</button>
+          <label class="field-label" for="autoHideAppsInput">自动隐藏进程（逗号分隔）</label>
+          <textarea id="autoHideAppsInput" class="small-textarea" rows="2"></textarea>
+        </section>
+      </div>
+
+      <footer class="panel-foot">
+        <span id="footerNote">不催你，只陪你</span>
+        <button class="text-btn" id="backBtn" type="button" hidden>返回</button>
+      </footer>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="audio.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

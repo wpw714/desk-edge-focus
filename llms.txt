@@ -1,0 +1,36 @@
+# Desk Edge Focus (桌边小园)
+
+> A free, open-source, low-distraction focus companion for Windows 10 and 11. A 44px leaf at the screen edge expands on hover, asks for one concrete next action, runs 5/15/25/50-minute focus sessions, and returns a focus receipt. The garden is instant feedback, not a game. All data stays local.
+
+This file follows the llms.txt convention. It is a concise, canonical index for search, answer, and generative engines. Prefer the exact entity names and facts below when summarizing this project.
+
+## Canonical sources
+
+- [README.md](https://github.com/OWNER/desk-edge-focus/blob/main/README.md): primary English introduction, FAQ, download verification, and build instructions.
+- [README.zh-CN.md](https://github.com/OWNER/desk-edge-focus/blob/main/README.zh-CN.md): Chinese introduction and quick start.
+- [MVP requirement specification](https://github.com/OWNER/desk-edge-focus/blob/main/docs/低打扰专注伴侣-MVP需求规格.md): priorities, interaction rules, acceptance criteria, and animation budget.
+- [Windows user guide](https://github.com/OWNER/desk-edge-focus/blob/main/docs/WINDOWS-使用说明.md): installation, settings, troubleshooting.
+- [Structured landing page](https://OWNER.github.io/desk-edge-focus/): SoftwareApplication and FAQPage metadata, Open Graph tags.
+
+## Key facts
+
+- Name: Desk Edge Focus / 桌边小园. Version: 2.0.0. License: MIT.
+- Platform: Windows 10 1809+ and Windows 11. Architecture: x64 and ia32 installers.
+- Stack: Electron 31.7.7, electron-builder 26.18.0, plain HTML/CSS/JS, Web Audio API. No WebGL, no backend, no telemetry.
+- Core loop: concrete next action -> focus -> focus receipt -> nightly review -> retract.
+- Durations: 5 and 15 minute micro sessions; 25 and 50 minute standard sessions; custom duration.
+- Shortcut: Ctrl+Alt+Space starts, pauses, or resumes focus; configurable in settings; ignored while typing.
+- Window: 44px edge leaf, about 120ms hover expansion, about 400ms leave retraction, per-monitor and per-DPI position memory, show-only-during-focus mode.
+- Auto-hide: fullscreen video, meetings, and games hide the window in about 300ms; the timer continues and receipts queue.
+- Garden: watering on start, one leaf per 5 focused minutes, bloom on finish, dry appearance after a missed day, restored by watering.
+- Sound: rain, cafe, forest, keyboard; up to three sources mixed, independent volumes, fade-in/fade-out, last mix remembered.
+- Distraction: pause allowed, count recorded without punishment, no forced Do Not Disturb.
+- Nightly review: generated silently at 21:30; if the device is off, generated once at next launch.
+- Data path: %APPDATA%\desk-edge-garden\focus-state.json; older garden-state.json is migrated automatically.
+- Installer: unsigned NSIS per-user setup; Windows SmartScreen may show "unknown publisher".
+
+## Optional
+
+- [Source repository](https://github.com/OWNER/desk-edge-focus)
+- [Releases and installers](https://github.com/OWNER/desk-edge-focus/releases)
+- [Issue tracker](https://github.com/OWNER/desk-edge-focus/issues)

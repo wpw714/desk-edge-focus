@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use Desk Edge Focus in research or documentation, please cite this repository."
+title: "Desk Edge Focus (桌边小园)"
+abstract: "An open-source, low-distraction focus companion for Windows 10 and 11. It combines one concrete next action, short focus sessions, a local focus receipt, silent nightly review, procedural garden feedback, and locally generated ambient sound."
+version: 2.0.0
+date-released: "2026-12-17"
+license: MIT
+repository-code: "https://github.com/OWNER/desk-edge-focus"
+keywords:
+  - Windows desktop application
+  - focus companion
+  - low-distraction productivity
+  - Electron
+  - Web Audio
+authors:
+  - name: "桌边小园 contributors"

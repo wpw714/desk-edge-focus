@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="桌边小园图标">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5cc4ac"/>
+      <stop offset="1" stop-color="#2e8ccc"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="url(#bg)"/>
+  <circle cx="188" cy="68" r="28" fill="#fff0b0"/>
+  <ellipse cx="128" cy="214" rx="96" ry="36" fill="#6b4f3f"/>
+  <path d="M128 198V108" stroke="#2b7e57" stroke-width="10" stroke-linecap="round"/>
+  <path d="M126 140C99 138 78 123 74 100c25-3 49 10 55 34z" fill="#69d18a"/>
+  <path d="M130 126c5-25 26-39 50-36-2 24-22 39-47 40z" fill="#8ce6a4"/>
+  <path d="M128 110l-12 18h24z" fill="#a8edaa"/>
+</svg>

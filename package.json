@@ -1,0 +1,63 @@
+{
+  "name": "desk-edge-garden",
+  "version": "2.0.0",
+  "description": "桌边小园 - 桌面边缘的低打扰专注伴侣",
+  "main": "src/main/main.js",
+  "author": "桌边小园",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --enable-logging",
+    "icons": "python scripts/generate_icons.py",
+    "pack": "electron-builder --win --dir",
+    "dist": "electron-builder --win",
+    "dist:x64": "electron-builder --win --x64",
+    "dist:ia32": "electron-builder --win --ia32"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "electron": "31.7.7",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "com.deskedge.garden",
+    "productName": "桌边小园",
+    "copyright": "Copyright © 2026 桌边小园",
+    "directories": {
+      "output": "dist",
+      "buildResources": "assets"
+    },
+    "files": [
+      "src/main/**/*",
+      "src/renderer/**/*",
+      "assets/**/*",
+      "package.json",
+      "!node_modules/**/*"
+    ],
+    "icon": "assets/icon.ico",
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": ["x64", "ia32"]
+        }
+      ],
+      "icon": "assets/icon.ico",
+      "artifactName": "桌边小园-专注伴侣-Setup-${version}-${arch}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "桌边小园",
+      "runAfterFinish": true,
+      "deleteAppDataOnUninstall": false,
+      "include": "assets/installer.nsh"
+    },
+    "compression": "maximum",
+    "asar": true
+  }
+}
