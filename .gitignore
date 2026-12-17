@@ -10,5 +10,6 @@ Thumbs.db
 .git-github-raw.tmp
 .git-cred-fill.tmp
 .tmp-*.js
+.fix-assets.js
 .release*.json
 .rename.json
